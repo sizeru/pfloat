@@ -39,8 +39,8 @@ int main() {
 This library was created as part of an autograder that verifies a floating point multiplier for UT Austin's Advanced Computer Architecture class (C S 350C).
 
 # Known Discrepancies
-This library produces a different result from the GNU bfloat16 library on particular rounding modes.
-I believe this library is correct, but haven't taken the time to confirm.
+Our library, when approaching zero from the negative side, on the rounding mode `ROUND_DOWN`, will output `-N_min`, while the standard library for bfloat16 outputs 0.
+I believe the behavior of this library conforms with IEEE-753 spec.
 
 # License
 This software is licensed under MPL-2.0,
